@@ -19,7 +19,7 @@ export class ArrayController implements ArrayRepository{
     }
 
     removerRepetidos(): void {
-        console.log(`Removendo duplicadas com sucesso!`);
+        console.log(`Removendo duplicatas com sucesso!`);
         
         for (let elemento of this.listaArray){
             elemento.removeDuplicados();
